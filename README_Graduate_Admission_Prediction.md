@@ -18,7 +18,7 @@ admission chances from the available input features.
 -   **Source:** Kaggle
 -   **Dataset:** Graduate Admission (Graduate Admission 2)
 -   **Target:** Chance of Admit
--   **Dataset link:** \[Add your Kaggle dataset URL\]
+-   **Dataset link:** https://www.kaggle.com/code/data0027/graduate-admission
 
 > Confirm the exact target-column spelling and dataset version used in
 > your notebook.
@@ -59,11 +59,11 @@ admission chances from the available input features.
 -   **Model:** Artificial Neural Network (ANN)
 -   **Reported R² score:** **81%**
 -   **Target variable:** `Chance of Admit`
--   **Train-test split:** \[Add the exact split, e.g. 80:20\]
--   **Loss function:** \[Add the loss used\]
--   **Optimizer:** \[Add the optimizer used\]
--   **Epochs:** \[Add the number of epochs\]
--   **Validation split:** \[Add the value used\]
+-   **Train-test split:** \[ 80:20\]
+-   **Loss function:** mean sqaured error
+-   **Optimizer:** \Adam
+-   **Epochs:** 22
+-   **Validation split:** 0.2
 
 **Note:** The reported 81% is an R² score, not classification accuracy.
 
@@ -77,27 +77,7 @@ Along with training and evaluating the model, my goal was to understand
 the ANN workflow more clearly and strengthen the mathematical foundation
 needed for Forward Propagation and Backpropagation.
 
-## How to Run
 
-1.  Clone or download this repository.
-2.  Open the notebook (`.ipynb`) in Jupyter Notebook, Google Colab, or
-    Kaggle.
-3.  Download the dataset from the Kaggle link above and place it in the
-    path expected by the notebook.
-4.  Run the notebook cells in order.
-
-## Repository Contents
-
--   `notebook.ipynb` --- project notebook
--   `dataset.csv` --- dataset file (if redistribution is permitted)
--   `README.md` --- project documentation
-
-## Dataset License
-
-Check the original Kaggle dataset's license and terms before including
-dataset files in this repository.
-
-## Future Improvements
 
 -   Experiment with the number of layers and neurons.
 -   Compare regression metrics such as MAE, MSE, and RMSE.
